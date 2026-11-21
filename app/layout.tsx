@@ -10,6 +10,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import Footer from './components/footer'
 import GoogleAnalytics from './components/google-analytics'
 import { generateDomainMetadata } from './layout-server'
+import Script from 'next/script';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -55,6 +56,13 @@ export default function RootLayout({
           <Analytics />
           <SpeedInsights />
         </main>
+        <Script
+          id="fub-widget-tracker"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function() {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"), (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i; e.parentNode.insertBefore(t,e);}) (window,"https://widgetbe.com/agent",document,"widgetTracker"); window.widgetTracker("create", "WT-XQHVYQWW"); window.widgetTracker("send", "pageview");`,
+          }}
+        />
       </body>
     </html>
   )
