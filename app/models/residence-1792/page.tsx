@@ -60,14 +60,9 @@ export default async function Residence1792Page() {
   const email = config.contact.email
   const productSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Product',
+    '@type': 'RealEstateListing',
     name: 'Residence 1792',
     description: '1,792 sq ft, 3-4 bedrooms, 2.5 bathrooms',
-    category: 'New Home Construction',
-    brand: {
-      '@type': 'Brand',
-      name: 'Century Communities',
-    },
     url: 'https://www.bravadohomes.com/models/residence-1792',
     image: 'https://www.bravadohomes.com/images/bravado/floor-plans/residence-1792.jpg',
     offers: {
