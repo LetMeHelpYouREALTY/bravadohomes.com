@@ -51,7 +51,7 @@ export default async function TransparencyPage() {
         "@type": "HowToStep",
         "position": 2,
         "name": "Neighborhood Analysis",
-        "text": "We analyze neighborhoods based on: location factors (proximity to work, healthcare, shopping), school district quality (if applicable), community amenities and lifestyle fit, growth potential and market trends, safety and demographics, and long-term value appreciation."
+        "text": "We analyze neighborhoods based on: location factors (proximity to work, healthcare, shopping), the schools that serve each address (confirmed with CCSD), community amenities, growth potential and market trends, and long-term value appreciation."
       },
       {
         "@type": "HowToStep",
@@ -137,9 +137,8 @@ export default async function TransparencyPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Community Characteristics</h3>
             <ul className="list-disc list-inside text-gray-700 space-y-2">
-              <li>School district quality and ratings (if applicable)</li>
+              <li>Assigned schools for the address (check zoning with CCSD)</li>
               <li>Community amenities (parks, pools, clubhouses, trails)</li>
-              <li>Safety statistics and neighborhood demographics</li>
               <li>Community culture and lifestyle fit</li>
               <li>HOA fees, rules, and what they cover</li>
             </ul>
@@ -178,8 +177,8 @@ export default async function TransparencyPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Step 2: Neighborhood Analysis</h3>
             <p className="text-gray-700 leading-relaxed">
-              We analyze neighborhoods based on location factors, school district quality (if applicable), 
-              community amenities, growth potential, safety, demographics, and long-term value appreciation. 
+              We analyze neighborhoods based on location factors, the schools assigned to each address (check zoning with CCSD), 
+              community amenities, growth potential, and long-term value appreciation. 
               We provide transparent analysis of each neighborhood's pros and cons.
             </p>
           </div>

@@ -270,7 +270,7 @@ export default async function Residence1792Page() {
               Starting at <strong>$429,990</strong>, the <strong>Residence 1792</strong> offers an accessible entry point into <strong>luxury new construction homes in North Las Vegas</strong>. This price point represents exceptional value when you consider that every <strong>Bravado home</strong> includes the <strong>Century Connect® smart home package</strong> as standard equipment. Unlike other builders where similar technology costs $5,000-$10,000 as an upgrade, <strong>Century Communities</strong> includes it in every Residence 1792, providing immediate value and long-term convenience.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              For first-time homebuyers, the <strong>Residence 1792</strong> provides the perfect starter home without feeling like a starter home. The quality construction, premium finishes, and thoughtful design create a living experience that rivals homes costing significantly more. The flexibility to choose between 3 or 4 bedrooms allows you to select the configuration that best fits your current needs, with the option to adapt as your family grows or needs change.
+              For first-time homebuyers, the <strong>Residence 1792</strong> provides the perfect starter home without feeling like a starter home. The quality construction, premium finishes, and thoughtful design create a living experience that rivals homes costing significantly more. The flexibility to choose between 3 or 4 bedrooms allows you to select the configuration that best fits your current needs.
             </p>
           </div>
           
@@ -280,7 +280,7 @@ export default async function Residence1792Page() {
               The <strong>Residence 1792's two-story design</strong> provides excellent separation between living and sleeping areas. The downstairs great room and kitchen create a central gathering space, while the upstairs bedrooms provide quiet retreat spaces. The <strong>expansive loft</strong> on the upper level offers additional flexible space that can serve as a playroom, home office, or second living area.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              The <strong>private primary suite</strong> with its deluxe bath and roomy walk-in closet provides parents with a luxurious retreat at the end of the day. The two generous secondary bedrooms share a hall bathroom, which is both practical and space-efficient. The convenient upstairs laundry room eliminates the need to carry laundry up and down stairs, making daily chores more manageable for busy families.
+              The <strong>private primary suite</strong> with its deluxe bath and roomy walk-in closet provides a private retreat at the end of the day. The two generous secondary bedrooms share a hall bathroom, which is both practical and space-efficient. The convenient upstairs laundry room eliminates the need to carry laundry up and down stairs.
             </p>
           </div>
         </div>
@@ -462,7 +462,7 @@ export default async function Residence1792Page() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Daily Living in Residence 1792</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The <strong>Residence 1792's</strong> thoughtful design creates a living experience that enhances your daily routines. The open-concept layout on the main level allows for easy flow between the great room, kitchen, and dining area, making it perfect for both everyday living and entertaining. The <strong>spacious center island</strong> in the kitchen becomes a natural gathering spot for family meals, homework, or casual conversation.
+              The <strong>Residence 1792's</strong> thoughtful design creates a living experience that enhances your daily routines. The open-concept layout on the main level allows for easy flow between the great room, kitchen, and dining area, making it perfect for both everyday living and entertaining. The <strong>spacious center island</strong> in the kitchen becomes a natural gathering spot for meals or casual conversation.
             </p>
             <p className="text-gray-700 leading-relaxed">
               The <strong>two-story design</strong> provides privacy and separation between living and sleeping areas. The upstairs bedrooms offer quiet retreats, while the main level remains active and accessible. The <strong>expansive loft</strong> provides additional flexible space that adapts to your needs—whether that's a home office, playroom, or additional living area. This flexible design ensures your <strong>Residence 1792</strong> works for your lifestyle both now and in the future.

@@ -58,7 +58,7 @@ export default async function HendersonPage() {
             Henderson is one of Las Vegas's most desirable suburban communities, offering nearby public schools, 
             neighborhoods, and good value relative to Summerlin. Located southeast of Las Vegas, 
             Henderson features older neighborhoods with average home prices starting around $550,000+. 
-            The community is known for school district ratings, multiple shopping centers, golf courses, 
+            The community is known for multiple shopping centers, golf courses, 
             and extensive community amenities. {agent?.name || 'Dr. Jan Duffy'} provides expert guidance for 
             buyers considering Henderson and can help you find homes that match your needs and budget.
           </p>
@@ -74,8 +74,8 @@ export default async function HendersonPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Schools</h3>
             <p className="text-gray-700 leading-relaxed">
-              Henderson is served by the Clark County School District with excellent ratings. Many schools 
-              in the area receive high marks for academic performance, making it an ideal choice for families.
+              Henderson is served by the Clark County School District. School assignments depend on the 
+              address, so check zoning with CCSD for each home.
             </p>
           </div>
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">

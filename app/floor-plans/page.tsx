@@ -584,7 +584,7 @@ export default async function FloorPlansPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               Think about how you currently use your living space. Do you need a home office or den? How many 
               bedrooms do you actually need right now? The Residence 1792 offers flexibility with 3-4 bedrooms, 
-              making it ideal for smaller families or those who want extra space for guests or a home office.
+              with room for guests or a home office.
             </p>
             <p className="text-gray-700 leading-relaxed">
               If you're planning to grow your family or frequently host guests, the Residence 2119 with its 
@@ -603,7 +603,7 @@ export default async function FloorPlansPage() {
             </p>
             <p className="text-gray-700 leading-relaxed">
               The two-story design of all Bravado floor plans provides privacy and separation between living and 
-              sleeping areas, which becomes more valuable as families grow. The upstairs bedrooms create a quiet 
+              sleeping areas, which many buyers value. The upstairs bedrooms create a quiet 
               retreat, while downstairs living areas remain accessible for entertaining and daily activities.
             </p>
           </div>
@@ -644,8 +644,7 @@ export default async function FloorPlansPage() {
             well-appointed kitchen provide the perfect space for everyday living and entertaining.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            The Residence 1792 is ideal for first-time homebuyers, professionals, small families, or empty 
-            nesters looking to downsize without sacrificing quality or style. The spacious center island in the 
+            The Residence 1792 is Bravado's smallest plan. The spacious center island in the 
             kitchen and large walk-in pantry provide ample storage and workspace. The charming dining area with 
             direct patio access makes outdoor dining and entertaining easy and enjoyable.
           </p>
@@ -683,19 +682,18 @@ export default async function FloorPlansPage() {
           <h3 className="text-2xl font-bold mb-6 text-gray-900">Residence 2119: Maximum Space and Flexibility</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
             At 2,119 square feet, the Residence 2119 is Bravado's largest floor plan, starting at $479,790. This 
-            is the perfect choice for families who want maximum space and flexibility. The modeled downstairs den 
+            plan offers the most space and flexibility. The modeled downstairs den 
             provides additional living space that can serve as a home office, guest room, playroom, or media 
-            room—whatever your family needs most.
+            room.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             As the largest floor plan in the community, the Residence 2119 offers the most generous living 
-            spaces. The spacious great room is perfect for large family gatherings and entertaining, while the 
+            spaces. The spacious great room has room for large gatherings and entertaining, while the 
             gourmet kitchen with large island provides ample workspace for cooking and socializing. The 
             thoughtful layout ensures that even with more square footage, the home feels cohesive and well-designed.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            The Residence 2119 is ideal for larger families, multi-generational households, or those who simply 
-            want more room to spread out. The additional square footage provides flexibility for future needs, 
+            The Residence 2119 suits buyers who want more room to spread out. The additional square footage provides flexibility for future needs, 
             whether that's an extra bedroom, home-based business, or simply the desire for more personal space. 
             The investment in extra square footage pays dividends in comfort, functionality, and long-term value.
           </p>
@@ -757,7 +755,7 @@ export default async function FloorPlansPage() {
           <p className="text-gray-700 leading-relaxed">
             The gated community aspect provides security and exclusivity that enhances property values. The 
             thoughtful community design creates a sense of place and belonging, making Bravado more than just 
-            a collection of houses—it's a true community where neighbors become friends and families thrive.
+            a collection of houses—it's a true community where neighbors become friends.
           </p>
         </div>
       </div>

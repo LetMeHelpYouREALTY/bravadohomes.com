@@ -111,7 +111,7 @@ export default async function CommunityPage() {
           ideal place to call home in North Las Vegas.
         </p>
         <p className="text-lg text-gray-700 leading-relaxed mb-6 text-center max-w-4xl mx-auto">
-          As a <strong>Featured New Home Construction and Buyer Representation specialist</strong> with Century Communities, Dr. Jan Duffy brings unparalleled expertise in helping families navigate the new home construction process while ensuring your interests are always protected.
+          As a <strong>Featured New Home Construction and Buyer Representation specialist</strong> with Century Communities, Dr. Jan Duffy brings unparalleled expertise in helping buyers navigate the new home construction process while ensuring your interests are always protected.
         </p>
       </div>
 
@@ -126,7 +126,7 @@ export default async function CommunityPage() {
             <div className="text-4xl mb-4">🔒</div>
             <h3 className="text-xl font-bold mb-3 text-gray-900">Gated Security</h3>
             <p className="text-gray-700">
-              Enhanced security and privacy with controlled access system, ensuring your family's safety and peace of mind.
+              Enhanced security and privacy with controlled access system at the entrance.
             </p>
           </div>
           
@@ -134,7 +134,7 @@ export default async function CommunityPage() {
             <div className="text-4xl mb-4">🌳</div>
             <h3 className="text-xl font-bold mb-3 text-gray-900">Community Park</h3>
             <p className="text-gray-700">
-              Beautifully landscaped park with grass areas, perfect for family gatherings, outdoor games, and community events.
+              Beautifully landscaped park with grass areas, with room for picnics, outdoor games, and community events.
             </p>
           </div>
           
@@ -151,15 +151,13 @@ export default async function CommunityPage() {
           <div className="bg-white p-8 rounded-lg shadow-sm border card-hover">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Gated Security & Privacy</h3>
             <p className="mb-4 text-gray-700 leading-relaxed">
-              Bravado's gated entrance provides residents with enhanced security and privacy, 
-              creating an environment for families to thrive. The controlled access 
+              Bravado's gated entrance provides residents with enhanced security and privacy. 
+              The controlled access 
               system ensures that only residents and authorized visitors can enter the 
               community, giving you peace of mind whether you're at home or away.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              This secure setting allows children to play safely in the neighborhood while 
-              parents can relax knowing their family is protected within the community 
-              boundaries. The gated access also helps maintain property values and creates 
+              The gated access also helps maintain property values and creates 
               a sense of exclusivity that residents appreciate.
             </p>
           </div>
@@ -169,7 +167,7 @@ export default async function CommunityPage() {
             <p className="mb-4 text-gray-700 leading-relaxed">
               The heart of Bravado's community life centers around its beautifully landscaped 
               community park, featuring expansive grass areas perfect for picnics, outdoor 
-              games, and family gatherings. This thoughtfully designed space serves as a 
+              games, and get-togethers. This thoughtfully designed space serves as a 
               natural gathering point where neighbors can connect and build lasting friendships.
             </p>
             <p className="text-gray-700 leading-relaxed">
@@ -319,8 +317,8 @@ export default async function CommunityPage() {
             <div className="flex items-center">
               <div className="feature-icon mr-4">🔦</div>
               <div>
-                <h4 className="font-bold text-gray-900">Safe, Well-Lit Pathways</h4>
-                <p className="text-gray-700">Secure walking areas for all times of day</p>
+                <h4 className="font-bold text-gray-900">Well-Lit Pathways</h4>
+                <p className="text-gray-700">Lighted walking areas</p>
               </div>
             </div>
             <div className="flex items-center">
@@ -353,7 +351,7 @@ export default async function CommunityPage() {
             <h3 className="text-xl font-bold mb-4 text-gray-900">Quality Construction</h3>
             <p className="text-gray-700">
               Built with premium materials and attention to detail, ensuring lasting 
-              value and comfort for your family.
+              value and comfort.
             </p>
           </div>
           
@@ -428,8 +426,7 @@ export default async function CommunityPage() {
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Community Bonds</h3>
             <p className="mb-4 text-gray-700 leading-relaxed">
               Bravado fosters a strong sense of community through its thoughtful design and 
-              welcoming atmosphere. The neighborhood attracts families who value quality, 
-              security, and a sense of belonging. Residents often describe Bravado as more 
+              welcoming atmosphere. Residents often describe Bravado as more 
               than just a place to live – it's a place where neighbors become friends and 
               community bonds strengthen over time.
             </p>
@@ -437,8 +434,8 @@ export default async function CommunityPage() {
               The community's layout encourages interaction among residents, with homes 
               positioned to create natural gathering spaces and opportunities for casual 
               encounters. This design philosophy, combined with the gated setting and shared 
-              amenities, creates an environment where families can feel truly at home and 
-              connected to their neighbors.
+              amenities, creates natural chances to meet 
+              neighbors.
             </p>
           </div>
           
@@ -465,8 +462,7 @@ export default async function CommunityPage() {
           The Bravado Community Lifestyle: More Than Just a Place to Live
         </h2>
         <p className="text-lg text-gray-700 text-center mb-12 max-w-4xl mx-auto leading-relaxed">
-          Bravado isn't just a collection of houses—it's a true community where neighbors become friends, 
-          families thrive, and memories are made. The master-planned design creates an environment where 
+          Bravado isn't just a collection of houses—it's a true community where neighbors become friends.  The master-planned design creates an environment where 
           residents enjoy both privacy and community connection, making it the perfect place to call home.
         </p>
 
@@ -579,7 +575,7 @@ export default async function CommunityPage() {
           Experience the Bravado Community Difference
         </h2>
         <p className="text-xl mb-8 opacity-90">
-          Ready to discover what makes Bravado the perfect community for your family? 
+          Ready to discover what makes Bravado different? 
           Dr. Jan Duffy invites you to experience firsthand the exceptional lifestyle 
           and new home construction process that awaits you in this premier North Las Vegas development.
         </p>

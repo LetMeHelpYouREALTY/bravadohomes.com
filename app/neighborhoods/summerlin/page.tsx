@@ -35,7 +35,6 @@ const neighborhoodComparison = {
   columns: ["Feature", "Summerlin", "Henderson", "North Las Vegas", "Centennial Hills"],
   rows: [
     { feature: "Average Home Price", "summerlin": "$650,000+", "henderson": "$550,000+", "north-las-vegas": "$450,000+", "centennial-hills": "$500,000+" },
-    { feature: "School District Rating", "summerlin": "Excellent", "henderson": "Excellent", "north-las-vegas": "Good", "centennial-hills": "Good" },
     { feature: "Golf Courses", "summerlin": "Multiple", "henderson": "Several", "north-las-vegas": "Limited", "centennial-hills": "Limited" },
     { feature: "Shopping Centers", "summerlin": "Multiple", "henderson": "Multiple", "north-las-vegas": "Growing", "centennial-hills": "Growing" },
     { feature: "New Construction", "summerlin": "Limited", "henderson": "Moderate", "north-las-vegas": "Extensive", "centennial-hills": "Moderate" },
@@ -81,7 +80,7 @@ export default async function SummerlinPage() {
             Summerlin is one of Las Vegas's premier master-planned communities, offering nearby public schools, 
             extensive amenities, golf courses, and older neighborhoods. Located on the western edge 
             of Las Vegas, Summerlin features higher-end homes with average prices starting around $650,000+. 
-            The community is known for its school district ratings, multiple golf courses, shopping 
+            The community is known for its multiple golf courses, shopping 
             centers, and extensive community amenities. {agent?.name || 'Dr. Jan Duffy'} provides expert 
             guidance for buyers considering Summerlin and can help you find homes that match your needs and budget.
           </p>
@@ -106,8 +105,8 @@ export default async function SummerlinPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Schools</h3>
             <p className="text-gray-700 leading-relaxed">
-              Summerlin is served by the Clark County School District with excellent ratings. Many schools 
-              in the area receive high marks for academic performance, making it an ideal choice for families.
+              Summerlin is served by the Clark County School District. School assignments depend on the 
+              address, so check zoning with CCSD for each home.
             </p>
           </div>
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">

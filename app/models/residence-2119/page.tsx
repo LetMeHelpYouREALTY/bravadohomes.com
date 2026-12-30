@@ -276,7 +276,7 @@ export default async function Residence2119Page() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Maximum Space and Flexible Rooms</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              At <strong>2,119 square feet</strong>, the <strong>Residence 2119</strong> provides the most generous living spaces available at <strong>Bravado</strong>. This is the perfect choice for larger families, multi-generational households, or those who simply want more room to spread out. The <strong>modeled downstairs den</strong> provides additional flexible space that can serve as a home office, guest room, playroom, or media room—whatever your family needs most.
+              At <strong>2,119 square feet</strong>, the <strong>Residence 2119</strong> provides the most generous living spaces available at <strong>Bravado</strong>. It suits buyers who want more room to spread out. The <strong>modeled downstairs den</strong> provides additional flexible space that can serve as a home office, guest room, playroom, or media room.
             </p>
             <p className="text-gray-700 leading-relaxed">
               The <strong>spacious great room</strong> is perfect for large gatherings and entertaining, while the <strong>gourmet kitchen with large island</strong> provides ample workspace for cooking and socializing. The thoughtful layout ensures that even with more square footage, the home feels cohesive and well-designed. The additional space provides flexibility for future needs, whether that's an extra bedroom, home-based business, or simply the desire for more personal space.
@@ -300,7 +300,7 @@ export default async function Residence2119Page() {
             The <strong>Residence 2119's</strong> additional square footage provides flexibility that smaller floor plans cannot match. The <strong>modeled downstairs den</strong> is particularly valuable, offering a separate space that can adapt to your changing needs. Whether you need a home office for remote work, a guest room for visitors, a playroom for children, or a media room for entertainment, the den provides the flexibility to accommodate your lifestyle.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            The <strong>bonus loft space</strong> on the upper level offers additional flexibility, creating opportunities for a second home office, craft room, or additional living area. This flexibility is especially valuable as your family's needs evolve over time. The Residence 2119's thoughtful design ensures that every square foot serves a purpose and contributes to your daily living experience, making it the ideal choice for those who want maximum space and versatility.
+            The <strong>bonus loft space</strong> on the upper level offers additional flexibility, creating opportunities for a second home office, craft room, or additional living area. The Residence 2119's thoughtful design ensures that every square foot serves a purpose and contributes to your daily living experience, making it the ideal choice for those who want maximum space and versatility.
           </p>
         </div>
       </div>
@@ -444,7 +444,7 @@ export default async function Residence2119Page() {
               The <strong>Residence 2119's</strong> larger square footage provides strong appreciation potential as the <strong>Bravado community</strong> matures and surrounding infrastructure develops. Larger homes typically appreciate well in growing markets, and the <strong>North Las Vegas area</strong> continues to show strong growth patterns. The combination of quality construction from <strong>Century Communities</strong>, premium features, and included smart home technology create lasting appeal that maintains value over time.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              The <strong>2,119 square foot</strong> size appeals to a broad range of buyers, from larger families to those seeking maximum space and luxury. The flexibility of the floor plan, with its downstairs den and bonus loft space, ensures the home remains desirable as buyer preferences evolve. The investment in extra square footage pays dividends in comfort, functionality, and long-term value, making the Residence 2119 an excellent investment choice.
+              The <strong>2,119 square foot</strong> size appeals to a broad range of buyers seeking maximum space. The flexibility of the floor plan, with its downstairs den and bonus loft space, ensures the home remains desirable as buyer preferences evolve. The investment in extra square footage pays dividends in comfort, functionality, and long-term value, making the Residence 2119 an excellent investment choice.
             </p>
           </div>
           

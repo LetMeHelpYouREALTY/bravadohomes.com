@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: "What are current cap rates for Las Vegas investment properties?",
-    answer: "Cap rates for Las Vegas investment properties typically range from 5-8% depending on location, property type, and condition. North Las Vegas may offer higher cap rates due to lower entry prices, while established areas like Summerlin may have lower cap rates but stronger appreciation. Dr. Jan Duffy analyzes cap rates for specific investment opportunities."
+    answer: "Cap rates for Las Vegas investment properties typically range from 5-8% depending on location, property type, and condition. North Las Vegas may offer higher cap rates due to lower entry prices, while areas built out since the 1990s like Summerlin may have lower cap rates but stronger appreciation. Dr. Jan Duffy analyzes cap rates for specific investment opportunities."
   },
   {
     question: "Should I invest in new construction or resale properties?",

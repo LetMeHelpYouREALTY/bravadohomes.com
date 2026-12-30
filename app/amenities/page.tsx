@@ -91,7 +91,7 @@ export default async function AmenitiesPage() {
               Luxury Community Living at Bravado
             </h2>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              <strong>Bravado</strong> offers residents a <strong>premium lifestyle</strong> with carefully designed amenities and features that enhance daily living. This gated community in North Las Vegas combines <strong>luxury, convenience, and security</strong> to create the perfect environment for modern families.
+              <strong>Bravado</strong> offers residents a <strong>premium lifestyle</strong> with carefully designed amenities and features that enhance daily living. This gated community in North Las Vegas combines <strong>luxury, convenience, and security</strong> with a controlled-access gate, a community park, and walking paths.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
               Located at <strong>5060 Wind Springs Street, North Las Vegas, NV 89031</strong>, Bravado provides easy access to <strong>I-15, Craig Ranch Regional Park</strong>, and all the amenities that make North Las Vegas an exceptional place to call home.
@@ -245,7 +245,7 @@ export default async function AmenitiesPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Community Park and Green Spaces</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The <strong>Bravado community park</strong> serves as the heart of neighborhood life, providing beautifully landscaped green spaces where families can gather, children can play, and neighbors can connect. The park features expansive grass areas perfect for picnics, outdoor games, and community events. This thoughtfully designed space creates opportunities for social interaction while providing a peaceful retreat from daily routines.
+              The <strong>Bravado community park</strong> serves as the heart of neighborhood life, providing beautifully landscaped green spaces where neighbors can gather and connect. The park features expansive grass areas perfect for picnics, outdoor games, and community events. This thoughtfully designed space creates opportunities for social interaction while providing a peaceful retreat from daily routines.
             </p>
             <p className="text-gray-700 leading-relaxed">
               The park's design includes multiple seating areas, shade trees, and well-maintained landscaping that creates an attractive environment year-round. Whether you're hosting a birthday party, enjoying a quiet afternoon, or participating in community events, the <strong>community park</strong> provides the perfect setting. The proximity to these recreational spaces is one of the key benefits of living in the <strong>Bravado community</strong>.
@@ -255,10 +255,10 @@ export default async function AmenitiesPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Walking Paths and Active Lifestyle</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The <strong>walking paths</strong> throughout Bravado create a network of routes that encourage active living and provide safe, scenic ways to explore the community. These well-maintained pathways are perfect for morning jogs, evening strolls, or simply taking a walk with family or pets. The paths wind through the community, connecting different areas while providing opportunities to enjoy the beautiful Nevada weather and natural surroundings.
+              The <strong>walking paths</strong> throughout Bravado create a network of routes that encourage active living and provide scenic ways to explore the community. These well-maintained pathways are perfect for morning jogs, evening strolls, or simply taking a walk with pets. The paths wind through the community, connecting different areas while providing opportunities to enjoy the beautiful Nevada weather and natural surroundings.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              The walking path system promotes health and wellness while fostering community connections. Residents often meet neighbors while walking, creating a sense of community that extends beyond property boundaries. The paths are designed to be accessible and safe, with proper lighting for evening use, making it easy to maintain an active lifestyle regardless of the time of day.
+              The walking path system promotes health and wellness while fostering community connections. Residents often meet neighbors while walking, creating a sense of community that extends beyond property boundaries. The paths are designed to be accessible, with lighting for evening use, making it easy to maintain an active lifestyle regardless of the time of day.
             </p>
           </div>
         </div>
@@ -332,7 +332,7 @@ export default async function AmenitiesPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Health and Wellness Promotion</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The <strong>walking paths</strong> and <strong>community parks</strong> at Bravado encourage active living and outdoor recreation. These amenities make it easy to maintain a healthy lifestyle without leaving your neighborhood. The walking paths provide safe, accessible routes for daily exercise, while the park areas offer space for outdoor activities, sports, and recreation.
+              The <strong>walking paths</strong> and <strong>community parks</strong> at Bravado encourage active living and outdoor recreation. These amenities make it easy to maintain a healthy lifestyle without leaving your neighborhood. The walking paths provide accessible routes for daily exercise, while the park areas offer space for outdoor activities, sports, and recreation.
             </p>
             <p className="text-gray-700 leading-relaxed">
               The combination of active lifestyle amenities and proximity to <strong>Craig Ranch Regional Park</strong> creates abundant opportunities for exercise, recreation, and outdoor enjoyment. This emphasis on health and wellness contributes to a higher quality of life for Bravado residents, making it easier to maintain an active, healthy lifestyle.
@@ -342,10 +342,10 @@ export default async function AmenitiesPage() {
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
             <h3 className="text-2xl font-bold mb-4 text-gray-900">Community Connection and Social Opportunities</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The <strong>community amenities</strong> at Bravado create natural gathering spaces where neighbors can meet, socialize, and build lasting friendships. The park areas provide ideal settings for community events, casual meetups, and family gatherings. These shared spaces foster a sense of community that enhances the overall living experience.
+              The <strong>community amenities</strong> at Bravado create natural gathering spaces where neighbors can meet, socialize, and build lasting friendships. The park areas provide ideal settings for community events, casual meetups, and get-togethers. These shared spaces foster a sense of community that enhances the overall living experience.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              The walking paths also create opportunities for casual encounters with neighbors, promoting community connection and social interaction. This sense of community is one of the most valued aspects of living in Bravado, creating an environment where neighbors become friends and families feel truly at home. The thoughtful design of these amenities encourages interaction while respecting privacy and individual preferences.
+              The walking paths also create opportunities for casual encounters with neighbors, promoting community connection and social interaction. This sense of community is one of the most valued aspects of living in Bravado, creating an environment where neighbors become friends. The thoughtful design of these amenities encourages interaction while respecting privacy and individual preferences.
             </p>
           </div>
         </div>

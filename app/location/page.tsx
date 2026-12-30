@@ -240,10 +240,9 @@ export default async function LocationPage() {
         </h2>
         <p className="mb-6 text-lg text-gray-700 leading-relaxed text-center max-w-4xl mx-auto">
           Just minutes from Bravado at <strong>5060 Wind Springs Street</strong>, Craig Ranch Regional Park serves as an extension 
-          of your backyard, offering endless recreational opportunities for the whole 
-          family. This expansive 170-acre park features multiple playgrounds, sports 
-          fields, walking trails, and picnic areas, making it the perfect destination 
-          for weekend family outings, birthday parties, and community events.
+          of your backyard, offering a wide range of recreation. This expansive 170-acre park features multiple playgrounds, sports 
+          fields, walking trails, and picnic areas, with space 
+          for weekend outings, birthday parties, and community events.
         </p>
         
         <div className="grid md:grid-cols-3 gap-8">
@@ -275,8 +274,8 @@ export default async function LocationPage() {
           </div>
           
           <div className="bg-white p-8 rounded-lg shadow-sm border card-hover text-center">
-            <div className="feature-icon mx-auto mb-4">👨‍👩‍👧‍👦</div>
-            <h3 className="text-xl font-bold mb-4 text-gray-900">Family Amenities</h3>
+            <div className="feature-icon mx-auto mb-4">🌳</div>
+            <h3 className="text-xl font-bold mb-4 text-gray-900">Park Amenities</h3>
             <ul className="space-y-3 text-gray-700">
               <li className="flex items-center justify-center">
                 <span className="text-green-500 mr-3">✓</span>
@@ -335,18 +334,14 @@ export default async function LocationPage() {
           Nearby Schools &amp; Education
         </h2>
         <p className="mb-4 text-gray-700 leading-relaxed">
-          Families at Bravado benefit from access to some of North Las Vegas's most 
-          respected educational institutions. The community is served by the Clark County 
-          School District, which provides comprehensive educational programs from 
-          elementary through high school. These schools are known for their dedicated 
-          teachers, modern facilities, and commitment to student success.
+          The community is served by the Clark County School District. The schools below 
+          are nearby; assignments depend on the address, so check zoning with CCSD.
         </p>
         <div className="grid md:grid-cols-3 gap-6 mb-6">
           <div className="bg-white p-6 rounded-lg shadow-sm border">
             <h3 className="text-lg font-semibold mb-3 text-gray-900">Raul Elizondo Elementary School</h3>
             <p className="text-gray-700 mb-3">
-              A highly-rated elementary school serving grades K-5, known for its 
-              strong academic programs and supportive learning environment.
+              An elementary school serving grades K-5.
             </p>
             <p className="text-sm text-gray-600">
               <strong>Distance:</strong> 3 miles from Bravado
@@ -374,10 +369,7 @@ export default async function LocationPage() {
           </div>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          These schools are committed to providing students with the tools they need 
-          to succeed in an ever-changing world. With modern technology, experienced 
-          educators, and comprehensive support services, students at these institutions 
-          receive a well-rounded education that prepares them for future success.
+          Check zoning with CCSD for the exact address before you write an offer.
         </p>
       </div>
 
@@ -577,9 +569,7 @@ export default async function LocationPage() {
           </p>
           <p className="text-gray-700 leading-relaxed">
             The location also provides access to various educational opportunities, including private schools, 
-            charter schools, and specialized programs. Families have options to choose the educational approach 
-            that best fits their children's needs, while the convenient location ensures that school commutes are 
-            manageable and don't add significant time to daily routines.
+            charter schools, and specialized programs.
           </p>
         </div>
       </div>

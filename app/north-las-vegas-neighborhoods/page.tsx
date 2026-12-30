@@ -25,7 +25,6 @@ export const metadata = {
     '89031 area neighborhoods',
     'North Las Vegas residential areas',
     'North Las Vegas community guide',
-    'North Las Vegas neighborhoods for families',
     'best areas North Las Vegas',
     'North Las Vegas zip codes',
     'North Las Vegas living'
@@ -78,8 +77,7 @@ export default async function NorthLasVegasNeighborhoodsPage() {
         <p className="text-lg text-gray-700 text-center mb-12 max-w-4xl mx-auto">
           North Las Vegas (zip code 89031) is one of Nevada's fastest-growing areas, offering a perfect blend 
           of suburban tranquility and urban convenience. With master-planned communities, nearby public schools, 
-          and proximity to major employment centers, North Las Vegas provides an ideal lifestyle for families 
-          and professionals alike.
+          and proximity to major employment centers, North Las Vegas offers a wide range of homes and commutes.
         </p>
 
         {/* Area Stats */}
@@ -97,8 +95,8 @@ export default async function NorthLasVegasNeighborhoodsPage() {
             <div className="text-gray-700">Craig Ranch Park</div>
           </div>
           <div className="bg-yellow-50 p-6 rounded-lg text-center">
-            <div className="text-3xl font-bold text-yellow-600 mb-2">Top</div>
-            <div className="text-gray-700">Rated Schools</div>
+            <div className="text-3xl font-bold text-yellow-600 mb-2">CCSD</div>
+            <div className="text-gray-700">Check School Zoning</div>
           </div>
         </div>
       </div>
@@ -336,7 +334,7 @@ export default async function NorthLasVegasNeighborhoodsPage() {
               North Las Vegas is experiencing significant growth in <strong>new construction communities</strong>, with master-planned developments offering modern amenities, smart home technology, and thoughtfully designed layouts. Communities like <strong>Bravado by Century Communities</strong> represent the future of North Las Vegas living, combining luxury features with accessible pricing.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              These <strong>new construction neighborhoods</strong> offer the latest in home design, energy efficiency, and community amenities. The gated communities provide security and exclusivity, while proximity to parks, schools, and shopping ensures convenience. New construction <strong>neighborhoods</strong> in North Las Vegas are particularly appealing to families, professionals, and first-time homebuyers who want modern features without the maintenance concerns of older homes.
+              These <strong>new construction neighborhoods</strong> offer the latest in home design, energy efficiency, and community amenities. The gated communities provide security and exclusivity, while proximity to parks, schools, and shopping ensures convenience. New construction <strong>neighborhoods</strong> in North Las Vegas offer modern features without the maintenance concerns of older homes.
             </p>
           </div>
           

@@ -84,7 +84,7 @@ export default async function ServicesPage() {
         </h2>
         <p className="text-lg text-gray-700 text-center mb-12 max-w-4xl mx-auto">
           As a Featured New Home Construction and Buyer Representation specialist with Century Communities, 
-          Dr. Jan Duffy provides unparalleled expertise in helping families navigate the new home construction 
+          Dr. Jan Duffy provides unparalleled expertise in helping buyers navigate the new home construction 
           process while ensuring your interests are always protected.
         </p>
 
