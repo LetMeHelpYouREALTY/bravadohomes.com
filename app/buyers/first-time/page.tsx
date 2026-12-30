@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: "What are the best neighborhoods for first-time buyers in Las Vegas?",
-    answer: "Best neighborhoods for first-time buyers in Las Vegas include: North Las Vegas (excellent value, new construction), Centennial Hills (nearby public schools), Summerlin (well-established, higher prices), Henderson (suburban feel, good value), and newer communities with smart home technology. Dr. Jan Duffy helps first-time buyers identify neighborhoods that match their budget, lifestyle, and long-term goals."
+    answer: "Best neighborhoods for first-time buyers in Las Vegas include: North Las Vegas (excellent value, new construction), Centennial Hills (nearby public schools), Summerlin (mature landscaping, higher prices), Henderson (suburban feel, good value), and newer communities with smart home technology. Dr. Jan Duffy helps first-time buyers identify neighborhoods that match their budget, lifestyle, and long-term goals."
   },
   {
     question: "How much do first-time buyers typically need for a down payment in Las Vegas?",

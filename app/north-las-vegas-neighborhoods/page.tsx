@@ -324,7 +324,7 @@ export default async function NorthLasVegasNeighborhoodsPage() {
           Comprehensive Guide to North Las Vegas Neighborhoods
         </h2>
         <p className="text-lg text-gray-700 text-center mb-12 max-w-4xl mx-auto leading-relaxed">
-          North Las Vegas (zip code 89031) encompasses diverse <strong>neighborhoods</strong> and <strong>communities</strong>, each offering unique characteristics and lifestyle benefits. Understanding the different <strong>North Las Vegas neighborhoods</strong> helps you find the perfect area that matches your preferences, lifestyle, and budget. From established residential areas to new master-planned communities like Bravado, North Las Vegas offers options for every homebuyer.
+          North Las Vegas (zip code 89031) encompasses diverse <strong>neighborhoods</strong> and <strong>communities</strong>, each offering unique characteristics and lifestyle benefits. Understanding the different <strong>North Las Vegas neighborhoods</strong> helps you find the perfect area that matches your preferences, lifestyle, and budget. From older residential areas to new master-planned communities like Bravado, North Las Vegas offers options for every homebuyer.
         </p>
         
         <div className="grid md:grid-cols-2 gap-8 mb-12">
@@ -339,12 +339,12 @@ export default async function NorthLasVegasNeighborhoodsPage() {
           </div>
           
           <div className="bg-white p-8 rounded-lg shadow-md border border-gray-200">
-            <h3 className="text-2xl font-bold mb-4 text-gray-900">Established Residential Areas</h3>
+            <h3 className="text-2xl font-bold mb-4 text-gray-900">Older Residential Areas</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              North Las Vegas also includes well-established <strong>neighborhoods</strong> with mature trees, established infrastructure, and strong community character. These areas offer a sense of permanence and stability, with proven property values and established amenities. Many of these <strong>neighborhoods</strong> feature larger lots and more traditional home designs.
+              North Las Vegas also includes older <strong>neighborhoods</strong> with mature trees and existing infrastructure and amenities. Many of these <strong>neighborhoods</strong> feature larger lots and more traditional home designs.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              Established <strong>North Las Vegas neighborhoods</strong> often provide excellent value for buyers who want character, mature landscaping, and community infrastructure. These areas typically have well-regarded schools, established shopping districts, and proven track records for property appreciation. Understanding both new and established <strong>neighborhoods</strong> helps you make the best choice for your situation.
+              Older <strong>North Las Vegas neighborhoods</strong> often provide excellent value for buyers who want character, mature landscaping, and community infrastructure. These areas typically have nearby schools (check zoning with CCSD) and existing shopping districts. Understanding both new and older <strong>neighborhoods</strong> helps you make the best choice for your situation.
             </p>
           </div>
         </div>
